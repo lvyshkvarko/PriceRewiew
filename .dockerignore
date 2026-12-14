@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!bot.py
+!tracker.py
+!sources.py
+!chart.py
+!chrome_bridge.py
+!requirements.txt
